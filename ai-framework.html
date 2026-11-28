@@ -675,7 +675,11 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
                 <text x="970" y="178" text-anchor="end" class="lbl pop" style="--dd:1860ms" font-size="12.5">Topologia e profilo tecnologico</text>
                 <text x="970" y="200" text-anchor="end" class="lbl pop" style="--dd:1920ms" font-size="12.5">cambiano con il codice.</text>
               </svg>
-              <p class="figcap"><span class="anno">Il confine è il ticket approvato: prima si decide e non si riscrive, dopo la codebase è la fonte di verità.</span></p>
+              <p class="figcap"><span class="anno">Il confine è il ticket approvato: prima si decide, dopo si implementa.</span></p>
+            </div>
+            <div class="noteline">
+              <p class="small">Non ripetiamo in Design Review ciò che la codebase dice già: <strong>là è la fonte di verità</strong>.</p>
+              <span class="anno">Decisione · Esecuzione</span>
             </div>
           </div>
         </div>
@@ -686,46 +690,7 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         </aside>
       </section>
 
-      <!-- ============ 07b · STABILE E FLUIDO ============ -->
-      <section class="slide" data-title="Cosa resta, cosa cambia" data-section="Il flusso" data-slug="due-regimi">
-        <div class="sbody">
-          <div class="shead">
-            <h2>Cosa resta stabile, cosa si muove</h2>
-            <p class="lead">L'intento approvato non si riscrive; <strong>topologia e tecnologie cambiano dentro le sessioni</strong>, senza aggiornare l'intento.</p>
-          </div>
-          <div class="scontent">
-            <div class="cols">
-              <div>
-                <div class="c-head">
-                  <svg class="icon" style="margin-right:7px" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/></svg>Parte stabile<span>La decide il team; l'agente non la aggiorna dopo il merge.</span>
-                </div>
-                <div class="c-row"><span class="c-name">Intento e PRD</span><span class="c-sub">Problema e confini restano quelli approvati: se cambiano, si riapre il confronto.</span></div>
-                <div class="c-row"><span class="c-name">Modello di dominio</span><span class="c-sub">Entità, relazioni e linguaggio si fissano in Design Review.</span></div>
-                <div class="c-row"><span class="c-name">Criteri di accettazione</span><span class="c-sub">Sono i criteri degli use case, non un'ipotesi da ritoccare.</span></div>
-              </div>
-              <div>
-                <div class="c-head">
-                  <svg class="icon" style="margin-right:7px" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>Parte fluida<span>La cambiano le sessioni individuali, mentre il codice prende forma.</span>
-                </div>
-                <div class="c-row"><span class="c-name">Topologia del sistema</span><span class="c-sub">Servizi, confini e dipendenze si spostano da una sessione all'altra.</span></div>
-                <div class="c-row"><span class="c-name">Profilo tecnologico</span><span class="c-sub">Librerie e pattern locali seguono le istruzioni condivise per gli agent: le skill.</span></div>
-                <div class="c-row"><span class="c-name">Scelte locali e debito</span><span class="c-sub">ADR e note tecniche restano accanto al codice, dove servono.</span></div>
-              </div>
-            </div>
-            <div class="noteline">
-              <p class="small">Non ripetiamo in Design Review ciò che la codebase dice già: <strong>là è la fonte di verità</strong>.</p>
-              <span class="anno">Decisione · Esecuzione</span>
-            </div>
-          </div>
-        </div>
-        <aside class="notes">
-          <p><strong>Cosa cambia e cosa no.</strong> La prima metà del ciclo è una decisione di team: PRD, modello di dominio e criteri di accettazione restano validi anche dopo l'implementazione. Se il codice rivela che l'intento era sbagliato, si riapre il confronto: non lo riscrive l'agente in autonomia.</p>
-          <p>La seconda parte vive nel codice. Una sessione individuale sposta servizi, confini e dipendenze, e aggiorna librerie e pattern seguendo le istruzioni condivise per gli agent: sono decisioni locali che nessuna Design Review ripete.</p>
-          <p>Per questo non chiediamo alla DR di descrivere la topologia attuale: la codebase è la fonte di verità, e la review verifica il comportamento, non la fotografia dell'architettura.</p>
-        </aside>
-      </section>
-
-      <!-- ============ 07c · TRACCIAMENTO DELLA SESSIONE ============ -->
+      <!-- ============ 07b · TRACCIAMENTO DELLA SESSIONE ============ -->
       <section class="slide" data-title="Tracciamento della sessione" data-section="Il flusso" data-slug="tracciamento-sessione">
         <div class="sbody">
           <div class="shead">
