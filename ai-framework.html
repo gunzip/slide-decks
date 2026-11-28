@@ -209,6 +209,8 @@ p{margin:0}
 .snippet .s-bar{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:11px 20px;border-bottom:1px solid var(--hair)}
 .snippet .s-title{font-size:14px;font-weight:600;color:var(--ink)}
 .snippet pre{margin:0;padding:15px 20px 17px;font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.52;color:var(--code);overflow:hidden}
+.snippet pre.prose{font-family:"Titillio","Helvetica Neue",Arial,sans-serif;font-size:15px;line-height:1.6;color:var(--body);white-space:pre-wrap;padding:16px 20px 18px}
+.snippet pre.prose b{font-weight:600;color:var(--ink)}
 .snippet .k{color:var(--ink)}
 .snippet .v{color:var(--body)}
 .snippet .m{color:var(--faint)}
@@ -897,12 +899,11 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
                   <span class="s-title">Use Case · UC-04 Limite rimborso</span>
                   <span class="stat acc">Contratto DR</span>
                 </div>
-                <pre><span class="k">id:</span> <span class="v">UC-04</span>
-<span class="k">attore:</span> <span class="v">Operatore Rimborsi</span>
-<span class="k">pre:</span> <span class="v">ordine SETTLED</span>
-<span class="k">se:</span> <span class="v">importo &lt;= 500 EUR → AUTO_APPROVED</span>
-<span class="k">se:</span> <span class="v">importo &gt; 500 EUR → PENDING_APPROVAL</span>
-<span class="k">mai:</span> <span class="v">RefundCredited se in attesa</span></pre>
+                <pre class="prose">Un operatore rimborsi chiede il rimborso di un ordine già regolato.
+
+Fino a 500 € il rimborso si chiude da solo in <b>AUTO_APPROVED</b>; oltre i 500 € resta in <b>PENDING_APPROVAL</b>, in attesa di una decisione.
+
+Finché è in attesa, nessun <b>RefundCredited</b> viene emesso.</pre>
               </div>
               <div aria-hidden="true" style="display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--accent)">
                 <svg class="icon" style="width:28px;height:28px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
