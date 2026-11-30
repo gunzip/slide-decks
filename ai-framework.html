@@ -492,19 +492,19 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         <div class="sbody">
           <div class="shead">
             <h2>Cosa vogliamo evitare</h2>
-            <p class="lead">Senza un riferimento condiviso, ogni passaggio allontana l'output dall'intento: <strong>il problema non è la velocità, è la deriva</strong>.</p>
+            <p class="lead">Senza un riferimento condiviso, ogni passaggio allontana l'output dagli obiettivi strategici.</p>
           </div>
           <div class="scontent">
             <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--hair-2);border-bottom:1px solid var(--hair-2)">
               <div style="padding:24px 28px 24px 0">
                 <span class="mono">01</span>
-                <h3 style="font-size:24px;margin-top:12px">Handoff informali</h3>
-                <p class="small" style="margin-top:14px">Richieste non tracciabili tra Product, Design e Engineering.</p>
+                <h3 style="font-size:24px;margin-top:12px">Build Trap</h3>
+                <p class="small" style="margin-top:14px">Richieste tattiche ed estemporanee tra Product, Design ed Engineering.</p>
               </div>
               <div style="padding:24px 28px;border-left:1px solid var(--hair)">
                 <span class="mono">02</span>
                 <h3 style="font-size:24px;margin-top:12px">Intento che si perde</h3>
-                <p class="small" style="margin-top:14px">Il requisito viene riscritto e mal interpretato dagli agent.</p>
+                <p class="small" style="margin-top:14px">Requisiti formalizzati troppo vaghi o troppo dettagliati vengono mal interpretati dagli agent.</p>
               </div>
               <div style="padding:24px 0 24px 28px;border-left:1px solid var(--hair)">
                 <span class="mono">03</span>
@@ -514,12 +514,12 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
             </div>
             <div class="noteline">
               <p class="small">Soluzione: stabilire contratti verificabili ad ogni passaggio, così che gli agent sappiano distinguere con precisione tra strategia (gli obiettivi stabili da raggiungere) e implementazione (le soluzioni contingenti per farlo).</p>
-              <span class="anno">Handoff → intento → codice</span>
+              <span class="anno">Build Trap → intento → codice</span>
             </div>
           </div>
         </div>
         <aside class="notes">
-          <p><strong>La sequenza del problema.</strong> Gli handoff informali trasformano il requisito in una catena di messaggi. Ogni funzione lo interpreta e lo riscrive; quando arriva all'agente, l'ultima frase pesa più dell'intento originario.</p>
+          <p><strong>La sequenza del problema.</strong> Le richieste tattiche ed estemporanee trasformano il requisito in una catena di messaggi. Ogni funzione lo interpreta e lo riscrive; quando arriva all'agente, l'ultima frase pesa più dell'intento originario.</p>
           <p>Il risultato può essere codice ben scritto ma sbagliato rispetto al sistema. Produciamo rework, diff più ampi e review difficili.</p>
           <p>La soluzione è un contratto verificabile a ogni passaggio: non più prompt isolati, ma un filo tracciabile dal requisito al test.</p>
         </aside>
