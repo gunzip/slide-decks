@@ -142,6 +142,7 @@ a:hover{color:var(--accent)}
 .cols .c-row{display:grid;gap:2px;padding:13px 0;border-bottom:1px solid var(--hair)}
 .cols .c-name{font-size:17px;font-weight:600;color:var(--ink)}
 .cols .c-sub{font-size:14.5px;color:var(--muted);line-height:1.45}
+.cols.tight .c-row{padding:10px 0}
 
 /* ---------- panel (spec sheet, examples) ---------- */
 .panel{border:1px solid var(--hair-2);border-radius:10px;background:#fff;overflow:hidden}
@@ -159,6 +160,7 @@ a:hover{color:var(--accent)}
 .frow2 .f-k{font-family:"Titillio","Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);padding-top:3px}
 .frow2 .f-v{font-size:17px;font-weight:600;color:var(--ink);line-height:1.4}
 .frow2 .f-v em{font-style:normal;font-weight:400;color:var(--muted);font-size:15px}
+.panel.dense .frow2{padding:8px 0}
 
 /* ---------- note rows ---------- */
 .noteline{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-top:22px}
@@ -504,31 +506,36 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         <div class="sbody">
           <div class="shead">
             <h2>Due filosofie a confronto</h2>
-            <p class="lead">mui-italia ha servito bene PagoPA per anni, ma <strong>le esigenze e le tecnologie sono cambiate</strong>.</p>
+            <p class="lead">mui-italia ha servito PagoPA per anni. È <strong>l'eredità di un progetto nato in un altro contesto tecnico</strong>.</p>
           </div>
           <div class="scontent">
-            <div class="cols signal">
+            <div class="cols signal tight">
               <div>
-                <div class="c-head">mui-italia · Stato attuale<span>MUI v5, Emotion, React 18.</span></div>
+                <div class="c-head">mui-italia · Eredità accumulata<span>MUI v5, Emotion, React 18: le scelte giuste quando è nato.</span></div>
                 <div class="c-row">
                   <span class="c-mark" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--warn)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
                   <span class="c-name">Handoff manuale</span>
-                  <span class="c-sub">Figma è solo un link nella story; nessun tracciamento automatico.</span>
+                  <span class="c-sub">Figma è solo un link nella story: nessun tracciamento.</span>
                 </div>
                 <div class="c-row">
                   <span class="c-mark" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--warn)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
                   <span class="c-name">Personalizzazione via override</span>
-                  <span class="c-sub">Adattare le linee guida PagoPA sopra MUI richiede frequenti override.</span>
+                  <span class="c-sub">Adattare le linee guida PagoPA richiede override continui.</span>
                 </div>
                 <div class="c-row">
                   <span class="c-mark" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--warn)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
                   <span class="c-name">Runtime CSS-in-JS</span>
-                  <span class="c-sub">Emotion inietta stili via JS: bundle pesante e overhead sul browser.</span>
+                  <span class="c-sub">Emotion calcola gli stili da JavaScript a ogni render.</span>
                 </div>
                 <div class="c-row">
                   <span class="c-mark" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--warn)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
-                  <span class="c-name">Legato al client rendering</span>
-                  <span class="c-sub">Incompatibile con l'architettura a Server Components di Next.js.</span>
+                  <span class="c-name">Un solo 'use client' all'ingresso</span>
+                  <span class="c-sub">Confine unico: ogni pagina porta al client anche ciò che è statico.</span>
+                </div>
+                <div class="c-row">
+                  <span class="c-mark" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+                  <span class="c-name">Gate solo visivi</span>
+                  <span class="c-sub">Chromatic vede i cambi di aspetto; accessibilità e API restano a mano.</span>
                 </div>
               </div>
               <div>
@@ -541,30 +548,32 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
                 <div class="c-row">
                   <span class="c-mark" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg></span>
                   <span class="c-name">100% nativo PagoPA</span>
-                  <span class="c-sub">Componenti disegnati direttamente sulle nostre linee guida, senza adattamenti forzati.</span>
+                  <span class="c-sub">Disegnati sulle linee guida PagoPA, senza adattamenti forzati.</span>
                 </div>
                 <div class="c-row">
                   <span class="c-mark" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg></span>
                   <span class="c-name">Zero CSS a runtime</span>
-                  <span class="c-sub">CSS statico precompilato: nessun ThemeProvider né overhead client.</span>
+                  <span class="c-sub">CSS statico precompilato: nessun ThemeProvider a runtime.</span>
                 </div>
                 <div class="c-row">
                   <span class="c-mark" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg></span>
                   <span class="c-name">Server Components first</span>
                   <span class="c-sub">Pronto per React 19: <span class="code">'use client'</span> solo dove serve interattività.</span>
                 </div>
+                <div class="c-row">
+                  <span class="c-mark" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg></span>
+                  <span class="c-name">Regressioni bloccate in CI</span>
+                  <span class="c-sub">API, DX e accessibilità controllate a ogni build: la PR si ferma.</span>
+                </div>
               </div>
-            </div>
-            <div class="noteline">
-              <p class="small">Non stiamo riscrivendo solo componenti: stiamo costruendo <strong>un'infrastruttura moderna e misurabile</strong>.</p>
-              <span class="anno">Report tecnico · 2026</span>
             </div>
           </div>
         </div>
         <aside class="notes">
           <p><strong>Cosa cambia nella pratica.</strong> Con mui-italia, se un designer cambia un padding su Figma, lo sviluppatore deve accorgersene, modificare il tema TypeScript a mano e verificare che non impatti altri punti. Inoltre, basandosi su Material UI, i consumer si trovano spesso a gestire configurazioni di override complesse, mentre ogni pagina carica Emotion e calcola gli stili a runtime.</p>
+          <p><strong>Perché parliamo di eredità.</strong> Nulla di questo è un errore di progetto: mui-italia è nato quando MUI v5 era la scelta disponibile e ci ha portato fin qui. Il punto è che ogni strato aggiunto in dieci anni — override, tema, runtime di styling — resta da mantenere. I controlli automatici si fermano al visivo: Chromatic intercetta i cambi di aspetto, mentre accessibilità e API pubbliche si verificano ancora a mano. Con @pagopa/ui partiamo da zero e quei controlli li mettiamo dentro la pipeline.</p>
           <p>Con @pagopa/ui, i nodi Figma sono censiti via API: 353 nodi tra componenti, varianti e icone. I token vengono estratti automaticamente e compilati in CSS puro statico. E soprattutto il design system è nativo: componenti pensati fin dall'inizio per PagoPA, senza dover forzare override su pattern terzi.</p>
-          <p>Chi sviluppa l'applicazione importa solo CSS già ottimizzato e componenti compatibili con React Server Components, con impatto zero sui tempi di risposta e sul bundle finale.</p>
+          <p>Chi sviluppa l'applicazione importa solo CSS già ottimizzato e componenti compatibili con React Server Components, senza peso aggiuntivo sul bundle finale.</p>
         </aside>
       </section>
 
@@ -573,19 +582,20 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         <div class="sbody">
           <div class="shead">
             <h2>Lo stack: moderno, leggero e pronto al futuro</h2>
-            <p class="lead">Quattro scelte architetturali concrete per <strong>eliminare il debito tecnico e massimizzare le performance</strong>.</p>
+            <p class="lead">Cinque scelte architetturali concrete, tenute in riga da <strong>controlli automatici</strong>.</p>
           </div>
           <div class="scontent">
-            <div class="panel" style="max-width:1000px">
+            <div class="panel dense" style="max-width:1000px">
               <div class="p-bar">
-                <span class="p-title icon-label"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>I quattro pilastri tecnologici</span>
+                <span class="p-title icon-label"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>I cinque pilastri</span>
                 <span class="stat acc">React 19 &amp; RSC</span>
               </div>
               <div class="p-body">
-                <div class="frow2"><span class="f-k">React 19 &amp; RSC</span><span class="f-v">Supporto nativo a React Server Components. <em>Zero JS al client per componenti statici, confini 'use client' minimi.</em></span></div>
-                <div class="frow2"><span class="f-k">Zero CSS-in-JS</span><span class="f-v">Tailwind 4 compilato a monte, varianti con CVA. <em>Nessun runtime di styling o ThemeProvider per i consumer.</em></span></div>
-                <div class="frow2"><span class="f-k">Primitive Headless</span><span class="f-v">Base UI per logica e accessibilità, senza stili vincolanti. <em>Tastiera e WAI-ARIA a monte; markup e stile 100% nostri, senza catene di override.</em></span></div>
-                <div class="frow2"><span class="f-k">Build &amp; Packaging</span><span class="f-v">Vite 8, ESM puro e subpath exports. <em>Tree-shaking reale: l'app importa e scarica solo ciò che usa davvero.</em></span></div>
+                <div class="frow2"><span class="f-k">React 19 &amp; RSC</span><span class="f-v">Supporto nativo ai React Server Components. <em>Zero JS al client per i componenti statici.</em></span></div>
+                <div class="frow2"><span class="f-k">Zero CSS-in-JS</span><span class="f-v">Tailwind 4 compilato a monte, varianti con CVA. <em>Nessun runtime di styling nel browser.</em></span></div>
+                <div class="frow2"><span class="f-k">Primitive Headless</span><span class="f-v">Base UI per logica e accessibilità, senza stili vincolanti. <em>Tastiera e WAI-ARIA a monte, markup e stile nostri.</em></span></div>
+                <div class="frow2"><span class="f-k">Build &amp; Packaging</span><span class="f-v">Vite 8, ESM puro e subpath exports. <em>L'app scarica solo ciò che importa.</em></span></div>
+                <div class="frow2"><span class="f-k">Contratti meccanici</span><span class="f-v">API pubblica, DX e budget CSS verificati in CI. <em>Una regressione ferma la PR prima del merge.</em></span></div>
               </div>
             </div>
             <div class="noteline">
@@ -599,10 +609,39 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
           <p>Secondo: zero CSS-in-JS. Diciamo addio a Emotion e al ricalcolo continuo di stili. Il CSS viene precompilato nel pacchetto: il principio è lo stesso documentato da GitHub Engineering nell'articolo "Improving site performance by shipping more CSS".</p>
           <p>Terzo: primitive headless (Base UI). Non dobbiamo sovrascrivere stili predefiniti di un framework esterno come con MUI: deleghiamo solo accessibilità, focus e gestione tastiera. Lo stile è al 100% nostro, modellato direttamente dai token di Figma.</p>
           <p>Quarto: packaging ESM moderno con subpath exports. Se importi Button, il bundler include solo il codice di Button, non l'intera libreria.</p>
+          <p><strong>Quinto: i contratti meccanici.</strong> Oltre al codice, il pacchetto porta con sé i controlli che lo tengono in riga: lo snapshot dell'API pubblica, le verifiche sulla DX di chi consuma, il budget del CSS a circa 21 KB gzip e il contratto di accessibilità di ogni storia. Non sono raccomandazioni su un wiki: se qualcuno li viola, la CI non lascia passare la PR.</p>
         </aside>
       </section>
 
-      <!-- ============ 05 · PIPELINE ============ -->
+      <!-- ============ 05 · CONSUMER ============ -->
+      <section class="slide" data-title="Chi integra il pacchetto" data-section="Lo stack moderno" data-slug="consumer-dx">
+        <div class="sbody">
+          <div class="shead">
+            <h2>Cosa trova chi integra il pacchetto</h2>
+            <p class="lead">Lo stesso lavoro si misura anche dal lato di chi lo installa: <strong>poche dipendenze, stili isolati, un solo punto di configurazione</strong>.</p>
+          </div>
+          <div class="scontent">
+            <div class="wtable tight">
+              <div class="wrow"><span class="w-name">Dipendenze da installare<span class="w-sub">Solo React e React DOM. Oggi il consumer si porta otto peer dependency, tra cui MUI, Emotion e una libreria in alpha.</span></span><span class="w-right mono">2 vs 8</span></div>
+              <div class="wrow"><span class="w-name">Stili che non collidono<span class="w-sub">CSS già compilato, con prefisso <span class="code">pui:</span> e cascade layers: convive con il Tailwind dell'app.</span></span><span class="w-right mono">zero collisioni</span></div>
+              <div class="wrow"><span class="w-name">Testi in un solo posto<span class="w-sub">Italiano e inglese si configurano una volta nel provider; il componente può sovrascrivere la sua stringa.</span></span><span class="w-right mono">i18n unica</span></div>
+              <div class="wrow"><span class="w-name">Link e navigazione<span class="w-sub">Il router si passa al provider una volta e i componenti lo usano al posto di un'ancora semplice.</span></span><span class="w-right mono">next/link</span></div>
+              <div class="wrow"><span class="w-name">Import mirati<span class="w-sub">Entrypoint separati per stili, token e icone: il bundle prende quello che l'app importa.</span></span><span class="w-right mono">subpath</span></div>
+            </div>
+            <div class="noteline">
+              <p class="small">Il pacchetto non impone come è fatta l'app: chiede un provider all'avvio e restituisce <strong>CSS statico</strong>.</p>
+              <span class="anno">Prospettiva di chi integra</span>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          <p><strong>Il punto di vista di chi installa.</strong> Il primo costo di una libreria non sono i componenti: è tutto quello che si porta dietro. mui-italia dichiara otto peer dependency, tra cui MUI, il lab ancora in alpha ed Emotion con i suoi pacchetti. Ogni aggiornamento di quella catena diventa un aggiornamento anche nell'applicazione.</p>
+          <p>@pagopa/ui ne dichiara due, React 19 e React DOM. Il CSS arriva già compilato, con un prefisso e i cascade layers: il Tailwind dell'applicazione continua a funzionare e le due regole non si contendono la stessa proprietà.</p>
+          <p>Poi ci sono le cose che di solito si scoprono tardi: i testi stanno tutti nel provider invece che sparsi tra i componenti, il router si collega una volta sola, gli entrypoint separati permettono di importare solo ciò che serve. Dettagli piccoli che però decidono se un'integrazione dura una settimana o un trimestre.</p>
+        </aside>
+      </section>
+
+      <!-- ============ 06 · PIPELINE ============ -->
       <section class="slide" data-title="Figma come sorgente" data-section="Allineamento automatico" data-slug="pipeline-allineamento">
         <div class="sbody">
           <div class="shead">
@@ -647,7 +686,7 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         </aside>
       </section>
 
-      <!-- ============ 06 · STATO ATTUALE ALLINEAMENTO ============ -->
+      <!-- ============ 07 · STATO ATTUALE ALLINEAMENTO ============ -->
       <section class="slide" data-title="La realtà oggi" data-section="Allineamento automatico" data-slug="sync-oggi-domani">
         <div class="sbody">
           <div class="shead">
@@ -682,7 +721,7 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         </aside>
       </section>
 
-      <!-- ============ 07 · PARITY ============ -->
+      <!-- ============ 08 · PARITY ============ -->
       <section class="slide" data-title="La parity visiva" data-section="Allineamento automatico" data-slug="prove-parity">
         <div class="sbody">
           <div class="shead">
@@ -693,9 +732,9 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
             <div class="split-view">
               <div class="wtable tight">
                 <div class="wrow"><span class="w-name">Mappatura del nodo<span class="w-sub">Ogni componente React è associato al rispettivo <span class="code">nodeId</span> Figma.</span></span><span class="w-right stat ok">Tracciato</span></div>
-                <div class="wrow"><span class="w-name">Regola breakpoint<span class="w-sub">Test visivi su larghezze canoniche: mobile a 320px, tablet e desktop.</span></span><span class="w-right mono">mobile: 320</span></div>
-                <div class="wrow"><span class="w-name">300 test visivi in CI<span class="w-sub">Confronto automatico render reale vs disegno Figma in Playwright.</span></span><span class="w-right stat ok">Gate in CI</span></div>
-                <div class="wrow"><span class="w-name">Contratti accessibilità<span class="w-sub">Verifica contrasto WCAG, focus da tastiera e annunci screen reader.</span></span><span class="w-right stat">Validato</span></div>
+                <div class="wrow"><span class="w-name">Parity visiva<span class="w-sub">Oltre 300 confronti automatici tra render e disegno Figma, mobile a 320px compreso.</span></span><span class="w-right stat ok">Gate in CI</span></div>
+                <div class="wrow"><span class="w-name">Zona tattile 44px<span class="w-sub">Pulsanti, link e icone arrivano a 44px anche quando il disegno è più compatto.</span></span><span class="w-right stat ok">WCAG 2.2</span></div>
+                <div class="wrow"><span class="w-name">Tastiera e screen reader<span class="w-sub">Focus visibile, ordine di tabulazione e testi annunciati correttamente, a ogni storia.</span></span><span class="w-right stat">Validato</span></div>
               </div>
               <div class="shot-card">
                 <div class="sc-bar">
@@ -715,11 +754,12 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         <aside class="notes">
           <p><strong>Come verifichiamo la fedeltà.</strong> Non ci affidiamo al "guarda e confronta": abbiamo oltre 300 casi di test in CI che eseguono il componente in un browser reale con Playwright e ne confrontano lo screenshot con il render di Figma.</p>
           <p>Fissiamo larghezze canoniche, ad esempio il mobile a 320px per garantire che sui dispositivi più piccoli nessun testo vada a capo in modo anomalo o tagli elementi.</p>
-          <p>Insieme alla parte visiva, verifichiamo i requisiti di accessibilità WCAG e ARIA. Se qualcosa non torna, il gate in CI fallisce e impedisce rilasci con regressioni.</p>
+          <p>Insieme alla parte visiva c'è il controllo di accessibilità, che tradotto vuol dire tre cose concrete: pulsanti, link e icone raggiungono una zona tattile di 44px senza cambiare il disegno; chi naviga da tastiera vede sempre dove si trova, perché l'anello di focus resta visibile; chi usa uno screen reader sente il nome del pulsante anche mentre il componente mostra lo stato di caricamento.</p>
+          <p>Se uno di questi controlli non passa, la CI blocca la PR esattamente come per la parity visiva.</p>
         </aside>
       </section>
 
-      <!-- ============ 08 · DRIFT ============ -->
+      <!-- ============ 09 · DRIFT ============ -->
       <section class="slide" data-title="Gestione modifiche" data-section="Allineamento automatico" data-slug="drift-coda">
         <div class="sbody">
           <div class="shead">
@@ -763,7 +803,7 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         </aside>
       </section>
 
-      <!-- ============ 09 · IL GIRO DI APERTURA ============ -->
+      <!-- ============ 10 · IL GIRO DI APERTURA ============ -->
       <section class="slide" data-title="Un esempio pratico" data-section="Allineamento automatico" data-slug="giro-di-apertura">
         <div class="sbody">
           <div class="shead">
@@ -806,7 +846,7 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         </aside>
       </section>
 
-      <!-- ============ 10 · DIALOGO DESIGNER ISSUE ============ -->
+      <!-- ============ 11 · DIALOGO DESIGNER ISSUE ============ -->
       <section class="slide" data-title="Domande ai designer" data-section="Allineamento automatico" data-slug="dialogo-designer-issue">
         <div class="sbody">
           <div class="shead">
@@ -850,7 +890,7 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         </aside>
       </section>
 
-      <!-- ============ 11 · MODELLO DI COLLABORAZIONE ============ -->
+      <!-- ============ 12 · MODELLO DI COLLABORAZIONE ============ -->
       <section class="slide" data-title="Modello operativo" data-section="Allineamento automatico" data-slug="modello-collaborazione">
         <div class="sbody">
           <div class="shead">
@@ -965,7 +1005,7 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         </aside>
       </section>
 
-      <!-- ============ 12 · DUE SKILL ============ -->
+      <!-- ============ 13 · DUE SKILL ============ -->
       <section class="slide" data-title="Le due skill" data-section="Delivery assistita" data-slug="due-skill">
         <div class="sbody">
           <div class="shead">
@@ -1003,7 +1043,35 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
         </aside>
       </section>
 
-      <!-- ============ 13 · DUE PILOT ============ -->
+      <!-- ============ 14 · SCELTE RIVEDIBILI ============ -->
+      <section class="slide" data-title="Scelte rivedibili" data-section="Proposta di pilot" data-slug="scelte-rivedibili">
+        <div class="sbody">
+          <div class="shead">
+            <h2>Scelte deliberate, aperte alla revisione</h2>
+            <p class="lead">Sono scelte attuali, non dogmi: <strong>se un caso reale lo richiede, le rivediamo</strong>.</p>
+          </div>
+          <div class="scontent">
+            <div class="plan">
+              <div class="p-row"><span class="p-n">01</span><span class="p-t">Solo React 19<em>React 18 resta fuori. È una scelta per spingere i Server Components: se serve, valutiamo un supporto transitorio.</em></span></div>
+              <div class="p-row"><span class="p-n">02</span><span class="p-t">API volutamente strette<em>Ogni componente accetta un solo formato di contenuto: elenchi già ordinati, righe identificate, scelte come testo. Meno libertà, meno modi di rompere il disegno.</em></span></div>
+              <div class="p-row"><span class="p-n">03</span><span class="p-t">Un solo provider<em>Il UIProvider aggiunge un contenitore nel DOM e senza di lui i componenti restano senza stile: se pesa, offriamo un'alternativa.</em></span></div>
+              <div class="p-row"><span class="p-n">04</span><span class="p-t">Export a grana grossa<em>Oggi si importa per gruppi — token, icone, componenti: il singolo componente non ha un suo ingresso. Possiamo darglielo.</em></span></div>
+            </div>
+            <div class="noteline">
+              <p class="small">Meglio metterle sul tavolo adesso che <strong>scoprirle a migrazione iniziata</strong>.</p>
+              <span class="anno">Decisioni aperte</span>
+            </div>
+          </div>
+        </div>
+        <aside class="notes">
+          <p><strong>Cosa possiamo cambiare.</strong> Nessuna di queste scelte è incisa nella pietra, e conviene dirlo prima che le trovi qualcun altro durante la migrazione.</p>
+          <p>React 19 è deliberato: senza React 19 non abbiamo i Server Components, che sono metà del risparmio. Se un'applicazione non riesce ad aggiornare entro tempi ragionevoli, però, un supporto transitorio a React 18 è discutibile con noi.</p>
+          <p>Le API strette sono una scelta di qualità. Un accordion accetta solo un elenco di voci: non può diventare un contenitore in cui ognuno infila quello che vuole, e le voci restano allineate tra loro. Una tabella chiede un identificativo per ogni riga, così un aggiornamento non finisce mai sulla riga sbagliata. Una tendina restituisce il testo scelto, non una struttura che ognuno interpreta a modo suo. Se un caso reale chiede più flessibilità, la aggiungiamo con criterio invece di lasciarla aperta a tutti.</p>
+          <p>Il provider unico è la scelta più discutibile: aggiunge un contenitore nel DOM e senza di lui i componenti restano senza stile. Se in un'applicazione diventa un problema, possiamo offrire un percorso alternativo. Lo stesso vale per l'export: oggi i componenti si importano in gruppo, quindi un'applicazione che ne usa tre passa dallo stesso ingresso che li porta tutti. Domani possiamo dare a ogni componente un ingresso suo, così ognuno carica solo quello che usa.</p>
+        </aside>
+      </section>
+
+      <!-- ============ 15 · DUE PILOT ============ -->
       <section class="slide" data-title="Proposte di pilot" data-section="Proposta di pilot" data-slug="due-pilot">
         <div class="sbody">
           <div class="shead">
@@ -1026,8 +1094,8 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
               </div>
             </div>
             <div class="noteline">
-              <p class="small">In entrambi i casi proponiamo: <strong>un perimetro di 4–6 settimane, un team dedicato e metriche condivise</strong>.</p>
-              <span class="anno">Proposta operativa</span>
+              <p class="small"><strong>Perimetro:</strong> 4–6 settimane, un owner tecnico e cinque metriche verificate insieme — CSS entro ~21 KB gzip, API pubblica stabile, zero violazioni di accessibilità sulle storie nuove, peer dependency invariate, tempo medio da nodo Figma a merge.</p>
+              <span class="anno">Metriche del pilot</span>
             </div>
           </div>
         </div>
@@ -1035,21 +1103,22 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
           <p><strong>Come procedere.</strong> Vi propongo due percorsi possibili per il pilot.</p>
           <p>Lo Scenario A è un progetto nuovo, greenfield: ad esempio un nuovo servizio. Ci permette di testare la catena completa da zero: da Figma a React 19 con RSC e CSS precompilato, senza codice pregresso.</p>
           <p>Lo Scenario B è una migrazione tout court: non è sostenibile un'integrazione parziale a pezzi o a singole sezioni, quindi serve individuare un'intera applicazione circoscritta (un'app o portale interno) e convertirla integralmente. Questo ci permette di misurare l'effettiva fattibilità del refactoring da mui-italia, il crollo del peso del bundle e la transizione a React 19.</p>
-          <p>In entrambi i casi serve un accordo semplice: 4-6 settimane, un owner tecnico identificato e metriche chiare da verificare insieme.</p>
+          <p>In entrambi i casi serve un accordo semplice: quattro-sei settimane e un owner tecnico identificato. Le metriche le fisserei prima di partire, perché sono già misurabili: il CSS del pacchetto resta entro circa 21 KB gzip, l'API pubblica non cambia rispetto allo snapshot, le storie nuove passano i controlli di accessibilità senza violazioni, le peer dependency non aumentano, e misuriamo il tempo medio tra il nodo Figma e il merge della PR.</p>
         </aside>
       </section>
 
-      <!-- ============ 14 · CHIUSURA ============ -->
+      <!-- ============ 16 · CHIUSURA ============ -->
       <section class="slide" data-title="Conclusioni" data-section="Proposta di pilot" data-slug="chiusura">
         <div class="sbody">
           <div class="divider-main">
             <h2 class="statement" style="max-width:none">Costruiamolo insieme</h2>
-            <p class="lead" style="font-size:21px;max-width:58ch">La PoC dimostra che possiamo avere <strong>allineamento automatico da Figma a React</strong>, architettura moderna con <strong>React 19 / RSC</strong>, <strong>zero runtime CSS</strong> e un <strong>design system 100% nostro</strong> (senza frizioni di override su librerie terze).
-              <br><br>Servono: conoscenza di dominio (design system, trade-off)<br>e delle best-practice frontend.<br><br>Progetto pilota da cui partire?</p>
+            <p class="lead" style="font-size:21px;max-width:58ch">La PoC dimostra che possiamo avere <strong>allineamento automatico da Figma a React</strong>, architettura moderna con <strong>React 19 / RSC</strong>, <strong>zero runtime CSS</strong> e un <strong>design system 100% nostro</strong>.
+              <br><br>L'agente scrive codice in fretta: quello che resta è il sistema di vincoli che gli impedisce di sbagliare, e la conoscenza di dominio che lo rende possibile.<br><br>Da quale progetto partiamo?</p>
           </div>
         </div>
         <aside class="notes">
-          <p><strong>Conclusioni.</strong> La tecnologia c'è e le fondamenta sono pronte: abbiamo dimostrato che il sync con Figma può essere automatico, che possiamo sfruttare React 19 e i Server Components, liberarci dal peso del runtime CSS-in-JS e superare i vincoli di personalizzazione delle librerie terze grazie a una soluzione nativamente nostra.</p>
+          <p><strong>Conclusioni.</strong> La tecnologia c'è e le fondamenta sono pronte: abbiamo dimostrato che il sync con Figma può essere automatico, che possiamo sfruttare React 19 e i Server Components, lasciarci alle spalle il peso del runtime CSS-in-JS e lavorare su un design system nativamente nostro, senza adattare una base pensata per altro.</p>
+          <p>La parte che conta non è la velocità con cui l'agente scrive componenti. È quello che gli mettiamo intorno: l'API pubblica bloccata da uno snapshot, il budget del CSS, i test di parity e di accessibilità. Senza quei vincoli l'agente produce codice sbagliato più in fretta; con quei vincoli produce codice che si può revisionare.</p>
           <p>Ora serve il passaggio più importante: portarlo a contatto con le esigenze reali dei team e dei prodotti di PagoPA.</p>
           <p>Grazie per l'attenzione, apriamo lo spazio per domande, dubbi e proposte su quale progetto pilota scegliere.</p>
         </aside>
