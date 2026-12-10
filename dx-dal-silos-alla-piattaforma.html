@@ -765,45 +765,45 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
       <section class="slide" data-title="Moduli e provider" data-section="La piattaforma" data-slug="mattoni">
         <div class="sbody">
           <div class="shead">
-            <h2>Architettura componibile, non inventata</h2>
-            <p class="lead">Chi scrive infrastruttura — persona o agente — non parte da un foglio bianco: <strong>sceglie tra mattoni che dichiarano a cosa servono</strong>.</p>
+            <h2>Costruire su componenti già pronti e collaudati</h2>
+            <p class="lead">Ogni team usa componenti standard già collaudati invece di progettare tutto da zero. <strong>Meno errori, meno costi, risultati prevedibili</strong>.</p>
           </div>
           <div class="scontent">
             <div class="cols">
               <div>
-                <div class="anno">Registry dei moduli</div>
+                <div class="anno">Componenti standardizzati</div>
                 <div class="c-row">
-                  <span class="c-name">Semantic versioning</span>
-                  <span class="c-sub">Ogni versione arriva con changelog e guida di migrazione: chi aggiorna sa cosa cambia.</span>
+                  <span class="c-name">Ogni componente ha versioni tracciate</span>
+                  <span class="c-sub">Chi aggiorna sa esattamente cosa cambia e come gestirlo. Nessuna sorpresa in produzione.</span>
                 </div>
                 <div class="c-row">
-                  <span class="c-name">Documentazione nel modulo</span>
-                  <span class="c-sub">Esempi d'uso e variabili accanto al codice che le consuma, non in una wiki separata.</span>
+                  <span class="c-name">Le istruzioni sono dove servono</span>
+                  <span class="c-sub">Niente dispersione su wiki diverse: il modo giusto di usare un componente è scritto accanto al componente.</span>
                 </div>
                 <div class="c-row">
-                  <span class="c-name">Use case perimetrati</span>
-                  <span class="c-sub">Il modulo dichiara a cosa serve — storage <span class="code">archive</span> o <span class="code">real_time</span> — non solo quali variabili accetta.</span>
+                  <span class="c-name">Scelte già prese, e prese bene</span>
+                  <span class="c-sub">Chi usa lo storage del prodotto sceglie tra opzioni già validate dall'azienda. Non può sbagliare per ignoranza.</span>
                 </div>
               </div>
               <div>
-                <div class="anno">Provider Terraform custom</div>
+                <div class="anno">Automazione di rete e nomi</div>
                 <div class="c-row">
-                  <span class="c-name">Spazi IP e subnet</span>
-                  <span class="c-sub">Indirizzamento e CIDR calcolati dal provider: nessuna collisione tra ambienti da verificare a mano.</span>
+                  <span class="c-name">L'indirizzamento è automatico</span>
+                  <span class="c-sub">La rete viene configurata dallo strumento, non a mano. Eliminiamo gli errori di configurazione che causano disservizi.</span>
                 </div>
                 <div class="c-row">
-                  <span class="c-name">Naming delle risorse</span>
-                  <span class="c-sub">La convenzione aziendale applicata dallo strumento, non dalla memoria di chi scrive.</span>
+                  <span class="c-name">Regole aziendali applicate dallo strumento</span>
+                  <span class="c-sub">Le convenzioni non dipendono dalla memoria delle persone: sono le stesse per tutti, sempre.</span>
                 </div>
                 <div class="c-row">
-                  <span class="c-name">Nessun input manuale</span>
-                  <span class="c-sub">Si dichiara l'intento; indirizzi e nomi non sono domande a cui l'agente deve rispondere.</span>
+                  <span class="c-name">Meno passi manuali, meno errori</span>
+                  <span class="c-sub">Il team dichiara cosa vuole ottenere; lo strumento completa i dettagli. C'è molto meno da sbagliare.</span>
                 </div>
               </div>
             </div>
             <div class="noteline">
-              <p class="small">Per questo un agente può scrivere infrastruttura: <strong>la regola che una persona avrebbe dovuto ricordare sta dentro lo strumento</strong>.</p>
-              <span class="anno">Registry · provider custom</span>
+              <p class="small">Le regole stanno nello strumento, non nella testa delle persone: questo rende affidabile il lavoro <strong>sia dei team sia degli assistenti AI</strong>.</p>
+              <span class="anno">Componenti standard · regole nello strumento</span>
             </div>
           </div>
         </div>
@@ -818,44 +818,44 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
       <section class="slide" data-title="Bootstrap e CI" data-section="La piattaforma" data-slug="efficienza">
         <div class="sbody">
           <div class="shead">
-            <h2>Bootstrap immediato, CI chirurgica</h2>
-            <p class="lead">Riduciamo il setup da settimane a minuti e <strong>abbattiamo l'attesa</strong> durante lo sviluppo.</p>
+            <h2>Da settimane a minuti, ogni giorno</h2>
+            <p class="lead">Un team che arriva parte in pochi minuti invece che in settimane: <strong>subito produttivo, subito conforme alle nostre regole</strong>.</p>
           </div>
           <div class="scontent">
             <div class="cols">
               <div>
-                <div class="anno">DX CLI</div>
+                <div class="anno">Setup automatico</div>
                 <div class="c-row">
-                  <span class="c-name">Repository e ambienti</span>
-                  <span class="c-sub">dev e prod in pochi minuti: il servizio nasce già conforme.</span>
+                  <span class="c-name">Un nuovo servizio nasce in minuti</span>
+                  <span class="c-sub">Ambienti e permessi già conformi alle policy aziendali dal primo giorno. Nessun progetto che parte da zero.</span>
                 </div>
                 <div class="c-row">
-                  <span class="c-name">Pipeline e permessi</span>
-                  <span class="c-sub">Già allineati alle policy cloud aziendali, senza passaggi manuali di richiesta accessi.</span>
+                  <span class="c-name">Niente richieste di accesso da inoltrare</span>
+                  <span class="c-sub">I permessi sono già configurati: si elimina uno dei colli di bottiglia che rallentano ogni avvio.</span>
                 </div>
                 <div class="c-row">
-                  <span class="c-name">Multi-cloud</span>
-                  <span class="c-sub">Lo stesso comando su ogni cloud adottato in azienda, senza setup riscritti.</span>
+                  <span class="c-name">Stesso metodo su tutti i cloud</span>
+                  <span class="c-sub">Chi impara una volta sa lavorare su tutti i cloud aziendali. Meno formazione, meno duplicazione.</span>
                 </div>
               </div>
               <div>
-                <div class="anno">CI selettiva e preview</div>
+                <div class="anno">Verifiche rapide e anteprime</div>
                 <div class="c-row">
-                  <span class="c-name">Monorepo</span>
-                  <span class="c-sub">Turborepo e Nx per gestire progetti complessi.</span>
+                  <span class="c-name">Strumenti per progetti complessi</span>
+                  <span class="c-sub">Diamo ai team gli strumenti giusti per gestire prodotti con molte parti in movimento.</span>
                 </div>
                 <div class="c-row">
-                  <span class="c-name">Build chirurgiche</span>
-                  <span class="c-sub">La CI testa solo i package toccati e riusa la cache.</span>
+                  <span class="c-name">Verifiche più rapide</span>
+                  <span class="c-sub">Le verifiche automatiche controllano solo ciò che è cambiato: feedback in minuti, non in ore. Gli sviluppatori non restano fermi ad aspettare.</span>
                 </div>
                 <div class="c-row">
-                  <span class="c-name">Preview istantanee</span>
-                  <span class="c-sub">Ogni modifica frontend ha subito un ambiente da guardare.</span>
+                  <span class="c-name">Dallo schermo al prodotto, subito</span>
+                  <span class="c-sub">Ogni modifica è subito visibile in un ambiente reale: chi decide vede prima cosa sta comprando.</span>
                 </div>
               </div>
             </div>
             <div class="fig" style="max-width:1000px;margin-top:14px">
-              <svg viewBox="0 0 1000 84" aria-label="Confronto della CI: senza calcolo dell'affected ogni push ricostruisce tutto il monorepo, con l'affected si costruiscono solo i package toccati">
+              <svg viewBox="0 0 1000 84" aria-label="Confronto delle verifiche automatiche: senza selezione, ogni modifica ricostruisce tutto il progetto; con la selezione si verifica solo ciò che è cambiato e il resto resta pronto dalla cache">
                 <g class="pop" style="--dd:100ms" transform="translate(0 17.5) scale(0.58)" fill="none" stroke="var(--fig-dim)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g>
                 <g class="pop" style="--dd:180ms" transform="translate(0 59.5) scale(0.58)" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></g>
                 <text x="22" y="30" class="lbl lbl-ink pop" style="--dd:120ms">Senza affected</text>
@@ -895,12 +895,12 @@ body.nd-open .notes-drawer{transform:translate(-50%,0);visibility:visible;transi
                 </g>
 
                 <text x="650" y="30" class="lbl pop" style="--dd:640ms" font-size="10.5">ogni push ricostruisce tutto</text>
-                <text x="650" y="72" class="lbl pop" style="--dd:720ms" font-size="10.5">solo i package toccati, il resto dalla cache</text>
+                <text x="650" y="72" class="lbl pop" style="--dd:720ms" font-size="10.5">verifica solo ciò che è cambiato, il resto resta pronto</text>
               </svg>
             </div>
             <div class="noteline">
-              <p class="small">Ogni minuto sottratto all'attesa è <strong>moltiplicato per ogni team, ogni giorno</strong>.</p>
-              <span class="anno">DX CLI · Turborepo / Nx</span>
+              <p class="small">Ogni minuto di attesa tolto a un team torna al prodotto — <strong>moltiplicato per ogni team, ogni giorno</strong>.</p>
+              <span class="anno">Setup automatico · verifiche selettive</span>
             </div>
           </div>
         </div>
